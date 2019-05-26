@@ -33,4 +33,10 @@
 
 # How to Setup Your .bashrc and .bashrc_profile
 * Make FIRST directory
-  * mk ~/Desktop/FIRST
+  * mkdir ~/Desktop/FIRST
+* Change to the FIRST directory
+  * cd ~/Desktop/FIRST
+* Download java-rnrr/software 
+  * git clone https://github.com/java-rnrr/software.git
+
+*
