@@ -1,7 +1,17 @@
 
 # How to Install Android Studio
 * The Android Studio Tutorial in the link below shows you how to download Android Studio in Section 9
-  * [FTC Android Studio  Programming Training Manual](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/android-studio-tutorial.pdf)
+  * [FTC Android Studio  Programming Training Manual]
+(https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/android-studio-tutorial.pdf)
+* Alternatively, watch the video and follow the additional instructions
+  * [FTC Tutorials: Android Studio Setup and Installation](https://youtu.be/uTjYo9w0TaY)
+     * The Android Studio Install and Setup Guy talks too fast, so turn on closed-captioning (CC) and use the settings to change the speed to 0.75 or 0.5, so the guy talks slower
+     * Go to the JDK Download site below: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+     * Select the JDK Platform (JDK) at the top, then it will ask you to click on the "Accept License Agreement check box under the Java SE Development Kit 10.0.2. Then click on the jdk-10.0.2_xxx, for your corresponding device.
+     * Then go thru the installation process for JDK
+     * Android Studio Download: https://developer.android.com/studio/index.html
+     * Click the Download button, then click the "I have read terms and conditions..." and click Download button.
+     * Then click on the downloaded file and drag it to applications.
 * You must disable Android Studio Instant Run shown in Section 9.2 of the Android Studio Tutorial because it can cause difficult-to-troubleshoot problems with Android Studio.
   * On the Android Studio launch window, click on Configure->Settings in the bottom right corner. Then go to the "Build, Execution, Deployment" on the left panel of the Settings window and click on the "Instant Run" on the left panel. Then uncheck the "Enable Instant Run..." check box to disable "Instant Run".
 
