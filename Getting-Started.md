@@ -1,5 +1,5 @@
 
-# How to Install Android Studio
+# How to Install JDK and Android Studio
 * The Android Studio Tutorial in the link below shows you how to download Android Studio in Section 9
   * [FTC Android Studio  Programming Training Manual](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/android-studio-tutorial.pdf)
 * Alternatively, watch the following video and follow the additional instructions listed below:
