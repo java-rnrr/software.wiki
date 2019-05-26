@@ -5,4 +5,4 @@
 ## Insert mode 
 * Insert is only for inserting text into a file.
 * Using i, I, a, A, cw, o, O, or R will place you into insert mode from command mode.
-![VI Insert Commands](https://drive.google.com/drive/u/0/folders/0B5rCKwBVYGhkc3JsaFpDUjA5ZUE)
+![VI Insert Commands](https://drive.google.com/file/d/1bf7gKUEBndDvRTf-7IQ3Y3lcVU6p-bnu/view)
