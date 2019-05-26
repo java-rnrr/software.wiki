@@ -38,5 +38,14 @@
   * cd ~/Desktop/FIRST
 * Download java-rnrr/software 
   * git clone https://github.com/java-rnrr/software.git
+* Change directory into 'software' directory
+  * cd ~/Desktop/FIRST/software
+* Copy .bashrc and .bashrc_profile files to home directory 
+  * Only .bashrc is run on non-login shells, while only .bash_profile is run on login shells.
+    * .bashrc_profile    
+      * When you log in .bash_profile is executed to configure your shell before the initial command prompt
+      * .bash_profile should contain things that need to be defined at login time only, like PATH and other environment variables, startup programs, etc. You just need things once, not in every shell you open. In most cases, you also need the things from .bashrc in your login shell. That's why .bash_profile sources .bashrc as well, but .bashrc doesn't usually source .bash_profile.
+    * .bashrc
+      * But, if you’ve already logged into your machine and open a new terminal window (xterm) then .bashrc is executed before the window command prompt. .bashrc is also run when you start a new bash instance by typing /bin/bash in a terminal.
+      * .bashrc should typically contain things you want to set in every shell you open, like aliases, functions, etc. These are per shell session items that are not inherited from environment.
 
-*
