@@ -2,7 +2,7 @@
 # How to Install Android Studio
 * The Android Studio Tutorial in the link below shows you how to download Android Studio in Section 9
   * [FTC Android Studio  Programming Training Manual](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/android-studio-tutorial.pdf)
-* Alternatively, watch the video and follow the additional instructions
+* Alternatively, watch the following video and follow the additional instructions listed below:
   * [FTC Tutorials: Android Studio Setup and Installation](https://youtu.be/uTjYo9w0TaY)
      * The Android Studio Install and Setup Guy talks too fast, so turn on closed-captioning (CC) and use the settings to change the speed to 0.75 or 0.5, so the guy talks slower
      * Go to the JDK Download site below: http://www.oracle.com/technetwork/java/javase/downloads/index.html
