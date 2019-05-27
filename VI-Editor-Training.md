@@ -1,4 +1,4 @@
-# Two Modes of VI
+# Two Modes of vi
 ## Command mode 
 * Command mode is used to move through text, search for words, save a file, etc. This mode covers everything except inserting code. 
 * Hit the Esc button to go from "Insert mode" to Command mode
