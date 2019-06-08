@@ -44,6 +44,10 @@
   * In System Preferences, click Security & Privacy, then click General. Click the lock and enter your password to make changes. Select App Store under the header “Allow apps downloaded from.” and select "App store and identified developers" [3 ways to install from unidentified developers on macOs sierra](https://www.cnet.com/how-to/3-ways-to-install-apps-from-unidentified-developers-on-macos-sierra/)
 * Change directory into 'software' directory
   * cd ~/Desktop/FIRST/software
+* What is difference between .bash_profile and .bashrc
+  * When you login (type username and password) via console, either sitting at the machine, or remotely via ssh: .bash_profile is executed to configure your shell before the initial command prompt.
+  * But, if you’ve already logged into your machine and open a new terminal window (xterm) then .bashrc is executed before the window command prompt. .bashrc is also run when you start a new bash instance by typing /bin/bash in a terminal.
+  * On OS X, Terminal by default runs a login shell every time, so this is a little different to most other systems, but you can configure that in the preferences.
 * Copy .bashrc and .bash_profile files to home directory 
   * Copy bashrc to ~/.bashrc
     * cp bashrc ~/.bashrc
