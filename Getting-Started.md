@@ -15,7 +15,8 @@
   * On the Android Studio launch window, click on Configure->Settings in the bottom right corner. Then go to the "Build, Execution, Deployment" on the left panel of the Settings window and click on the "Instant Run" on the left panel. Then uncheck the "Enable Instant Run..." check box to disable "Instant Run".
 
 # How to Create a GITHUB account
-* Go the the following website: [How to Create an Account on GitHub](https://www.wikihow.com/Create-an-Account-on-GitHub)
+* Go the the following website for the instructions: [How to Create an Account on GitHub](https://www.wikihow.com/Create-an-Account-on-GitHub)
+  * Got to [GITHUB website](https://github.com)
   * Select a username that you would like to use for this account. Make sure you write it down or remember it!!!
   * Select an email address.  I recommend you use your yourname@rocknrollrobots25.com email, but if you prefer you can use another email address, just remember which one. This email is important since it is the one that will receive your activation email with a link to activate the account, so don't pick an email that you cannot log into!!!
   * Select a password and make sure you remember it!  (the password must contain at least one lowercase letter, one number, and seven characters)
