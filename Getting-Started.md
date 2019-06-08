@@ -41,6 +41,7 @@
   * git clone https://github.com/java-rnrr/software.git
   * If you get the following message: "xcode-select: note: no developer tools were found at '/Applications/Xcode.app', requesting install."
   * Then either install xcode or download newer version of GIT.
+  * In System Preferences, click Security & Privacy, then click General. Click the lock and enter your password to make changes. Select App Store under the header “Allow apps downloaded from.” and select "App store and identified developers"
 * Change directory into 'software' directory
   * cd ~/Desktop/FIRST/software
 * Copy .bashrc and .bash_profile files to home directory 
