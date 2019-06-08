@@ -6,4 +6,5 @@
 * Insert is only for inserting text into a file.
 * Using i, I, a, A, cw, o, O, or R will place you into insert mode from command mode.
 ![VI Insert Commands](https://github.com/java-rnrr/software/blob/master/images/vi_insert_cmds.png)
+[VI Modes and Commands](http://rcsg-gsir.imsb-dsgi.nrc-cnrc.gc.ca/documents/basic/node168.html)
 
