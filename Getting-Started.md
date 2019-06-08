@@ -39,6 +39,8 @@
   * cd ~/Desktop/FIRST
 * Download java-rnrr/software 
   * git clone https://github.com/java-rnrr/software.git
+  * If you get the following message: "xcode-select: note: no developer tools were found at '/Applications/Xcode.app', requesting install."
+  * Then either install xcode or download newer version of GIT.
 * Change directory into 'software' directory
   * cd ~/Desktop/FIRST/software
 * Copy .bashrc and .bash_profile files to home directory 
