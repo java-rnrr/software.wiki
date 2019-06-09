@@ -26,6 +26,9 @@ A freezebot uses a two-wheel drivetrain and two  touch sensors (red for stop and
   * Change the hardware mapping from frontLeft, frontRight, backLeft, backRight to only two hardware mappings for leftWheel and rightWheel (e.g., leftWheel = hardwareMap.get(DcMotor.class, "leftWheel");)
   * Change the drivetrain instantiation from a FourWheelDirectDrivetrain to a TwoWheelDirectDrivetrain (drivetrain = new FourWheelDirectDrivetrain(frontRight, backRight, frontLeft, backLeft);) 
     * Don't forget to change the number of arguments in the instantiation of the TwoWheelDirectDrivetrain since it only requires two arguments.  
-      * To see the arguments, right click on TwoWheelDirectDrivetrain and select "Go To->Declaration", so you can look at the constructor in order to see what the arguments to TwoWheelDirectDrivetrain are.
-    }
-don't forget to change the arguments
+      * To see the arguments, right click on TwoWheelDirectDrivetrain and select "Go To->Declaration", so you can look at the constructor in the TwoWheelDirectDrivetrain file in order to see what the arguments to pass to the TwoWheelDirectDrivetrain constructor.
+        * A constructor in Java is a block of code similar to a method that’s called when an instance of an object is created. 
+          * The name of the constructor must be the same as the name of the class.
+          * A constructor doesn’t have a return type.
+      * Note that the setPowerLeft() and setPowerRight() methods in the TwoWheelDirectDrivetrain are empty, but need to have content in order to drive.  Look at the the setPowerLeft() and setPowerRight() methods in the FourWheelDirectDrivetrain file and try to figure out what changes you need to make in those methods in order to make the two-wheel drivetrain robot move.  Note that the contents of the setPowerLeft() and setPowerRight() methods in the TwoWheelDirectDrivetrain file are not the same as the ones in the FourWheelDirectDrivetrain because they have a different number of wheels.  
+
