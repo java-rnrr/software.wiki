@@ -18,8 +18,14 @@ A freezebot uses a two-wheel drivetrain and two  touch sensors (red for stop and
      * A pull first fetches the 'freezebot' branch into your local repository, then it merges the 'freezebot' branch from your local repository into your current working branch.
 ## Create two-wheel direct drive train from a four-wheel direct drive train
 * Bring up Android Studios
-  * Copy TeamCode/java/examples/FourWheelDriveTaskExample and copy it to TeamCode/java/test/TwoWheelDriveTaskExample
+  * Copy TeamCode/java/examples/FourWheelDriveTaskExample to TeamCode/java/test/TwoWheelDriveTaskExample
   * Change the name in the @Autonomous annotation from "FourWheelDriveTaskExample" to "TwoWheelDriveTaskExample"
   * Replace the frontLeft, frontRight, rearLeft, rearRight DcMotor declarations (e.g., "private DcMotor frontLeft;") to two declarations of leftWheel and rightWheel
   * Change the drivetrain declaration (e.g., private FourWheelDirectDrivetrain drivetrain;) from FourWheelDirectDriveTrain to TwoWheelDirectDriveTrain
+    * When you do this, TwoWheelDirectDriveTrain will be read because it needs the import statement, so click on TwoWheelDirectDriveTrain and type alt-enter and select "Import class"
   * Change the hardware mapping from frontLeft, frontRight, backLeft, backRight to only two hardware mappings for leftWheel and rightWheel (e.g., leftWheel = hardwareMap.get(DcMotor.class, "leftWheel");)
+  * Change the drivetrain instantiation from a FourWheelDirectDrivetrain to a TwoWheelDirectDrivetrain (drivetrain = new FourWheelDirectDrivetrain(frontRight, backRight, frontLeft, backLeft);) 
+    * Don't forget to change the number of arguments in the instantiation of the TwoWheelDirectDrivetrain since it only requires two arguments.  
+      * To see the arguments, right click on TwoWheelDirectDrivetrain and select "Go To->Declaration", so you can look at the constructor in order to see what the arguments to TwoWheelDirectDrivetrain are.
+    }
+don't forget to change the arguments
