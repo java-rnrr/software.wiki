@@ -3,7 +3,7 @@
     <ul>
        <li>Class 1</li>
            <ul>
-             <li>[Advanced Lesson 1|https://github.com/java-rnrr/software/wiki/zAdvanced---Lesson-1]
+             <li>[Advanced Lesson 1](https://github.com/java-rnrr/software/wiki/zAdvanced---Lesson-1)
              <li>[Beginner Lesson 1](https://github.com/java-rnrr/software/wiki/zBeginner---Lesson-1)
            </ul>
        <li>Class 2</li>
