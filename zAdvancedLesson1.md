@@ -19,3 +19,7 @@ A freezebot uses a two-wheel drivetrain and two  touch sensors (red for stop and
 ## Create two-wheel direct drive train from a four-wheel direct drive train
 * Bring up Android Studios
   * Copy TeamCode/java/examples/FourWheelDriveTaskExample and copy it to TeamCode/java/test/TwoWheelDriveTaskExample
+  * Change the name in the @Autonomous annotation from "FourWheelDriveTaskExample" to "TwoWheelDriveTaskExample"
+  * Replace the frontLeft, frontRight, rearLeft, rearRight DcMotor declarations (e.g., "private DcMotor frontLeft;") to two declarations of leftWheel and rightWheel
+  * Change the drivetrain declaration (e.g., private FourWheelDirectDrivetrain drivetrain;) from FourWheelDirectDriveTrain to TwoWheelDirectDriveTrain
+  * Change the hardware mapping from frontLeft, frontRight, backLeft, backRight to only two hardware mappings for leftWheel and rightWheel (e.g., leftWheel = hardwareMap.get(DcMotor.class, "leftWheel");)
