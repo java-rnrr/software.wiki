@@ -1,8 +1,12 @@
 <ul>
-  <li>Top level page
+  <li>Syllabus
     <ul>
-       <li>Sub-page</li>
-       <li>Sub-page two</li>
+       <li>Class 1</li>
+           <ul>
+             <li>Advanced Lesson 1
+           </ul>
+       <li>Class 2</li>
+       <li>Class 3</li>
     </ul>
   </li>
 </ul>
