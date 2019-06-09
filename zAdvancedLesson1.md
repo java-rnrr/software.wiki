@@ -16,4 +16,6 @@ A freezebot uses a two-wheel drivetrain and two  touch sensors (red for stop and
    * If you don't have a remote repository then add one. (hint: git add java-rnrr https://github.com/java-rnrr/FTC-Team-25.git). You can verify that you have added it by 'git remote -v'
    * Then pull the 'freezebot' branch from the java-rnrr remote repository into your current 'freezebot' branch (hint: git pull java-rnrr freezebot).  
      * A pull first fetches the 'freezebot' branch into your local repository, then it merges the 'freezebot' branch from your local repository into your current working branch.
-    
+## Create two-wheel direct drive train software
+* Bring up Android Studios
+  * Copy TeamCode/java/
