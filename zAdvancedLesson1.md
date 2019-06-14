@@ -30,5 +30,11 @@ A freezebot uses a two-wheel drivetrain and two  touch sensors (red for stop and
         * A constructor in Java is a block of code similar to a method that’s called when an instance of an object is created. 
           * The name of the constructor must be the same as the name of the class.
           * A constructor doesn’t have a return type.
-      * Note that the setPowerLeft() and setPowerRight() methods in the TwoWheelDirectDrivetrain are empty, but need to have content in order to drive.  Look at the the setPowerLeft() and setPowerRight() methods in the FourWheelDirectDrivetrain file and try to figure out what changes you need to make in those methods in order to make the two-wheel drivetrain robot move.  Note that the contents of the setPowerLeft() and setPowerRight() methods in the TwoWheelDirectDrivetrain file are not the same as the ones in the FourWheelDirectDrivetrain because they have a different number of wheels.  
+      * Note that the setPowerLeft() and setPowerRight() methods in the TwoWheelDirectDrivetrain are empty, but need to have content in order to drive.  Look at the the setPowerLeft() and setPowerRight() methods in the FourWheelDirectDrivetrain file and try to figure out what changes you need to make in those methods in order to make the two-wheel drivetrain robot move.  Note that the contents of the setPowerLeft() and setPowerRight() methods in the TwoWheelDirectDrivetrain file are not the same as the ones in the FourWheelDirectDrivetrain because they have a different number of wheels. 
 
+## Compiling
+
+
+## Now it's Time to Test!
+
+Before moving on to the next step, test to see if your software works so far.
