@@ -73,5 +73,6 @@
    * 'this' is a reference variable that refers to the current object
 ## What is abstract class
    * Abstract class in java can't be instantiated. An abstract class is mostly used to provide a base for subclasses to extend and implement the abstract methods and override or use the implemented methods in abstract class.
-   * [Abstract class](https://www.geeksforgeeks.org/abstract-classes-in-java/)
+   * [Abstract classes in java](https://www.geeksforgeeks.org/abstract-classes-in-java/)
+   * [What is an abstract class](https://www.javacoffeebreak.com/faq/faq0084.html)
  
