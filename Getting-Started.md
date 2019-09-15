@@ -14,6 +14,11 @@
 * You must disable Android Studio Instant Run shown in Section 9.2 of the Android Studio Tutorial because it can cause difficult-to-troubleshoot problems with Android Studio.
   * On the Android Studio launch window, click on Configure->Settings in the bottom right corner. Then go to the "Build, Execution, Deployment" on the left panel of the Settings window and click on the "Instant Run" on the left panel. Then uncheck the "Enable Instant Run..." check box to disable "Instant Run".
 
+# How to Update Android Studios
+  * Bring up Android Studios
+  * Click on Configure->Check for Updates
+  * Update and Restart
+
 # How to Create a GITHUB account
 * Go the the following website for the instructions: [How to Create an Account on GitHub](https://www.wikihow.com/Create-an-Account-on-GitHub)
   * Got to [GITHUB website](https://github.com)
