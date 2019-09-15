@@ -27,10 +27,7 @@
    * Remove the 'Example' from the name, "FourWheelDriveTask" to make it 'FourWheelDriveTask', then click OK
      * There will be a pop-up window "Add File to Git" that will ask if you want to add the file to Git.  The answer is 'yes' so click on the 'Add' button
    * Now click on the TeamCode->java->test expand arrow to see your new file, 'FourWheelDriveTask'
-## Now look at the imports and notice that it is importing the [Autonomous interface](https://www.guru99.com/java-interface.html)
-   * [Interface in Java](https://www.geeksforgeeks.org/interfaces-in-java/)
-   * An interface is a collection of abstract methods (i.e., methods that are declared, but contain no implementation). A class implements an interface, thereby inheriting the abstract methods of the interface. Along with abstract methods, an interface may also contain constants, default methods, static methods, and nested types.
-   * Interfaces specify what a class must do and not how. It is the blueprint of the class.
+## Now look at the imports and notice that it is importing the Autonomous annotation
 ## Make the opmode a Teleop opmode, change it from Autonomous to Teleop
    * Now you will see that it turns red indicating that it "Cannot resolve the symbol 'Teleop'"
 ## How to Auto-Import in Android Studios
@@ -75,4 +72,8 @@
    * Abstract class in java can't be instantiated. An abstract class is mostly used to provide a base for subclasses to extend and implement the abstract methods and override or use the implemented methods in abstract class.
    * [Abstract classes in java](https://www.geeksforgeeks.org/abstract-classes-in-java/)
    * [What is an abstract class](https://www.javacoffeebreak.com/faq/faq0084.html)
+## [Interface](https://www.guru99.com/java-interface.html)
+   * [Interface in Java](https://www.geeksforgeeks.org/interfaces-in-java/)
+   * An interface is a collection of abstract methods (i.e., methods that are declared, but contain no implementation). A class implements an interface, thereby inheriting the abstract methods of the interface. Along with abstract methods, an interface may also contain constants, default methods, static methods, and nested types.
+   * Interfaces specify what a class must do and not how. It is the blueprint of the class.
  
