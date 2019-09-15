@@ -28,6 +28,7 @@
      * There will be a pop-up window "Add File to Git" that will ask if you want to add the file to Git.  The answer is 'yes' so click on the 'Add' button
    * Now click on the TeamCode->java->test expand arrow to see your new file, 'FourWheelDriveTask'
 ## Now look at the imports and notice that it is importing the Autonomous annotation
+   * import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 ## Make the opmode a Teleop opmode, change it from Autonomous to Teleop
    * Now you will see that it turns red indicating that it "Cannot resolve the symbol 'Teleop'"
 ## How to Auto-Import in Android Studios
