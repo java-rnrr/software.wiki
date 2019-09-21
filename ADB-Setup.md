@@ -9,12 +9,12 @@
      * NOTE: if you do not see the phone device, then try the following 
        * "adb kill-server" then 
        * "adb start-server"  
-   * adb usb   # make sure adb is in usb modr
+   * adb usb   # make sure adb is in usb mode
    * adb tcpip 5555
    * Do an adb connect. For example:
      * adb connect 10.0.1.198   
        * To find this ip address, go on your robot controller phone settings->about->status->ip address
-   * Now you can disconnect the USB cable . 
+   * Now you can disconnect the USB cable 
    * You may want to open the adb window at the bottom of Android Studio in order to see the robot log output
 ## TROUBLESHOOTING: 
    * If you are having trouble with the connection, try "adb disconnect" and redo the adb commands above 
