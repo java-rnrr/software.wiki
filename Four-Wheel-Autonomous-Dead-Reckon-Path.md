@@ -37,6 +37,29 @@
 ## Comment out @Disabled by pre-pending it with '//' 
    * If the @Disabled is commented out (i.e., //@Disabled) that means that opmode will show up on your driver station phone in the list of Autonomous opmodes
    * If the @Disabled is NOT commented out (i.e., @Disabled) that means that the opmode will NOT show up on your driver station phone in the list of Autonomous opmodes
+## Change the name in the @Autonomous() annotation to the name you want to display in the Driver Station phone for the opmode name (e.g., @Autonomous(name = "FourWheelDeadReckonPath") )
+## Inspect/Update the drivetrain instantiation (i.e., the line that says "drivetrain = new FourWheelDirectDrivetrain(frontRight, rearRight, frontLeft, rearLeft) and determine whether your drive train type:
+* If it is a "DirectDrivetrain" (i.e., the motor is connected directory to the wheels), then leave the instantiation line as it is.
+* If it is a "FourWheelGearedDrivetrain" (i.e., the motor is connected to some gears that are attached to the wheel), then change the drivetrain instantiation line to the following:
+  * drivetrain = new FourWheelGearedDrivetrain(frontRight, rearRight, frontLeft, rearLeft);
+## Reset and Turn on Encoders
+* Under the drivetrain instantiation line, add code to set the current encoder position to zero
+  * drivetrain.resetEncoders();
+* Also add code to turn the encoders on
+  * drivetrain.encodersOn();
+## Now build your code and run it on the robot
+* Click on the green hammer on the top of the Android Studio window
+* Fix any errors
+* Upload the opmode to the Robot Controller phone or Control Hub and test out the code
+## If the robot is going backwards, when you think it should be going forward or vice versa, then use the setNonCanonicalMotorDirection() method
+* drivetrain.setNoncanonicalMotorDirection();
+
+
+
+
+
+
+
 ## [FTC Programming Notes](https://docs.google.com/presentation/d/11YGjNHSj0U4rMIyiJjfheWWH_4SBN2p-Thgo0-FeARk/edit#slide=id.g4876f696c9_0_177)
    * [DcMotor.RunMode Enums](https://ftctechnh.github.io/ftc_app/doc/javadoc/com/qualcomm/robotcore/hardware/DcMotor.RunMode.html)
 
