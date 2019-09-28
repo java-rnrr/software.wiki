@@ -20,12 +20,14 @@
        * Then in the 'Choose Destination Directory' pop-up window, on the 'Directory Structure' tab, click on TeamCode  /Users/<your_acct_name>/Desktop/FIRST/terkel/java, then click the OK button
        * Then in the New Package pop-up window, enter 'test' in the text box under "Enter new package name:', then click OK
      * You should now see a 'test' package under TeamCode/java
-## Copy DeadReckonExample to your 'test' package
-   * Copy DeadReckonExample from TeamCode->java->examples by right-clicking and selecting 'Copy'
+## Copy the FourWheelDeadReckonPath from last week's assignment and create a new file into to your 'test' package called 'FourWheelGearedMecanumWheel'
+   * Copy FourWheelDeadReckonPath from TeamCode->java->test by right-clicking and selecting 'Copy'
    * Then paste it into your TeamCode->java->test package by right-clicking on the 'test' package and selecting 'Paste'
-   * Give it a "New name" in the "Copy Class" pop-up window and change the name, "DeadReckonExample" to make it 'FourWheelDeadReckonPath', leave the "Destination package:" as 'test', and the "Target destination directory:" should be "[TeamCode] ~/Desktop/FIRST/terkel/java/test" then click OK
-     * There will be a pop-up window "Add File to Git" that will ask if you want to add the file to Git.  The answer is 'yes' so click on the 'Add' button
-   * Now click on the TeamCode->java->test expand arrow to see your new file, 'FourWheelDeadReckonPath'
+   * Give it a "New name" in the "Copy Class" pop-up window and change the name, "FourWheelDeadReckonPath" to make it 'FourWheelGearedMecanumWheel', leave the "Destination package:" as 'test', and the "Target destination directory:" should be "[TeamCode] ~/Desktop/FIRST/terkel/java/test" then click OK
+     * There will be a pop-up window "Add File to Git" that will ask if you want to add the file to Git.  
+       * The answer is 'no' if you do NOT want to automatically add the file to GIT. We are currently recommending to select 'no' so you become familiar with how to manually add files to GIT using the GIT commands on the command line.
+       * The answer is 'yes' if you want to automatically add the file to GIT, so click on the 'Add' button
+   * Now click on the TeamCode->java->test expand arrow to see your new file, 'FourWheelGearedMecanumWheel'
 ## Now look at the imports and notice that it is importing the Autonomous annotation
    * import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
    * Verify that your opmode is @Autonomous (versus Teleop) since we are developing an Autonomous opmode
@@ -37,6 +39,57 @@
 ## Comment out @Disabled by pre-pending it with '//' 
    * If the @Disabled is commented out (i.e., //@Disabled) that means that opmode will show up on your driver station phone in the list of Autonomous opmodes
    * If the @Disabled is NOT commented out (i.e., @Disabled) that means that the opmode will NOT show up on your driver station phone in the list of Autonomous opmodes
+## Change the name in the @Autonomous() annotation to the name you want to display in the Driver Station phone for the opmode name (e.g., @Autonomous(name = "FourWheelGearedMecanumWheel") )
+## Add a constant for TICKS_PER_INCH
+* [Neverrest-40 Motor Ticks Per Revolution](https://www.andymark.com/products/neverest-classic-40-gearmotor)
+  * [Encoders vs Distance](https://www.robotc.net/wikiarchive/Tutorials/Arduino_Projects/Mobile_Robotics/VEX/Using_encoders_to_drive_some_distance)
+  * Ticks Per Revolution: 1120
+  * [Diameter of Andy Mark 4 in. Standard Mecanum Wheel](https://www.andymark.com/products/4-in-standard-mecanum-wheel-set)
+  * circumference = pi * diameter
+  * circumference = 3.14 * 4 = 12.56
+  * distance = num_wheel_rotations * wheel_circumference
+    * Example, if the circumference of a wheel 2 inches and the wheel turns 3 times, the distance travelled is 6 inches
+    * distance = 3 wheel rotations * 2 inch wheel circumference = 6 inches travelled
+  * one wheel turn is 360 degrees
+    * Example, if the circumference of a wheel is 2 inch 
+      * if the wheel is turned 1 time, then the distance travelled is 2 inch * 1 wheel turn = 2 inches travelled
+      * if the wheel is turned 1/2, then the distance travelled is 2 inch * 1/2 wheel turn = 1 inch travelled
+      * if the wheel is turned 2 times, then the distance travelled is 2 inc * 2 wheel turns = 4 inches travelled
+  * number of times a wheel is turned = num_degrees_turned / 360
+    * if a wheel is turned 360 degrees, then 360 degrees turned/ 360 degrees = 1 wheel turn
+    * if a wheel is turned 180 degress, then 180 degrees turned/360 degrees = 1/2 wheel turn
+    * if a wheel is turned 720 degrees, then 720 degrees turned/360 degrees = 2 wheel turns
+  * distance = (degrees_turned/360) * circumference
+  * the number of encoder ticks for one revolution is 1120 ticks
+  * the number of degrees for one revolution is 360 degrees
+  * distance travelled = (num_ticks/1120) * circumference
+  * num_ticks = distance_travelled/circumference * 1120 
+  * num_ticks = 1 inch_travelled/12.56 inch_circumference * 1120 ticks
+  * num_ticks = ~90 ticks per inch (as measured by inspection was ~106, probably due to slippage)
+  * distance = (106 ticks_measured/1120 ticks_per_rev) * 12.56 inch_wheel_circumference = 1.19
+## Inspect/Update the drivetrain type declaration and instantiation
+* was:        private FourWheelDirectDrivetrain drivetrain;
+* change to:  private MechanumGearedDrivetrain drivetrain;
+* was:        drivetrain = new FourWheelDirectDrivetrain(frontRight, rearRight, frontLeft, rearLeft);
+* change to:  drivetrain = new MechanumGearedDrivetrain(TICKS_PER_INCH, frontRight, rearRight, frontLeft, rearLeft) ;
+## Make sure that Encoders have been Reset and Turned on
+* Under the drivetrain instantiation line, there should be code to set the current encoder position to zero
+  * drivetrain.resetEncoders();
+* Also add code to turn the encoders on
+  * drivetrain.encodersOn();
+## Now build your code and run it on the robot
+* Click on the green hammer on the top of the Android Studio window
+* Fix any errors
+* Upload the opmode to the Robot Controller phone or Control Hub and test out the code
+## If the robot is going backwards, when you think it should be going forward or vice versa, then use the setNonCanonicalMotorDirection() method
+* drivetrain.setNoncanonicalMotorDirection();
+
+
+
+
+
+
+
 ## [FTC Programming Notes](https://docs.google.com/presentation/d/11YGjNHSj0U4rMIyiJjfheWWH_4SBN2p-Thgo0-FeARk/edit#slide=id.g4876f696c9_0_177)
    * [DcMotor.RunMode Enums](https://ftctechnh.github.io/ftc_app/doc/javadoc/com/qualcomm/robotcore/hardware/DcMotor.RunMode.html)
 
