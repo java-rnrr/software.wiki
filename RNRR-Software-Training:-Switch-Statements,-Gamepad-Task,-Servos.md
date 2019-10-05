@@ -1,0 +1,64 @@
+#Switch Statements, Gamepad Task, Servos
+
+## Initial Setup
+We will be starting from the FourWheelDriveTaskExample in Teamcode/java/examples
+
+* right click FourWheelDriveTaskExample
+* select copy
+* paste to your test directory
+* rename the file to ServoTestExample
+
+## Update the Annotation
+Your annotation should look like this
+~~~
+@TeleOp(name = "ServoTestExample")
+//@Disabled
+~~~
+
+## Declare Your Servo Variables
+You can name these whatever you would like. Feel free to give your servo variables more descriptive names.
+~~~
+    private Servo rightServo;
+    private Servo leftServo;
+~~~
+
+## Use HardwareMap.Servo.get to get your Servo Configuration
+
+~~~
+    rightServo = hardwareMap.servo.get("rightServo");
+    leftServo = hardwareMap.servo.get("leftServo");
+~~~
+
+## Add Constants for Servo Open and Close positions
+Note: These will not be the final open and close positions, you will need to test the Servo motors to determine the open/close values.
+~~~
+    private final double OPEN_RIGHT_SERVO = 0;
+    private final double OPEN_LEFT_SERVO = 0;
+
+    private final double CLOSE_RIGHT_SERVO = 100;
+    private final double CLOSE_LEFT_SERVO = 100;
+~~~
+
+## Update your handleEvent function to handle a GamepadEvent
+
+~~~
+    @Override
+    public void handleEvent(RobotEvent e)
+    {
+        if (e instanceof GamepadTask.GamepadEvent) {
+            GamepadTask.GamepadEvent event = (GamepadTask.GamepadEvent) e;
+
+            switch (event.kind) {
+                case BUTTON_X_DOWN:
+                    rightServo.setPosition(OPEN_RIGHT_SERVO);
+                    leftServo.setPosition(OPEN_LEFT_SERVO);
+                    break;
+                case BUTTON_B_DOWN:
+                    rightServo.setPosition(CLOSE_RIGHT_SERVO);
+                    leftServo.setPosition(CLOSE_LEFT_SERVO);
+                    break;
+            }
+        }
+    }
+~~~
+
