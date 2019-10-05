@@ -35,12 +35,13 @@ Use HardwareMap.Servo.get to get your Servo Configuration and set initial Servo 
 
 ## Add Constants for Servo Open and Close positions
 Note: These will not be the final open and close positions, you will need to test the Servo motors to determine the open/close values.
+Remember that our Servos take values from 0-1. Since it is easier to work with whole numbers we will divide our constants by 256.
 ~~~
-    private final double OPEN_RIGHT_SERVO = 0;
-    private final double OPEN_LEFT_SERVO = 0;
+    private final double OPEN_RIGHT_SERVO = 0/256;
+    private final double OPEN_LEFT_SERVO = 0/256;
 
-    private final double CLOSE_RIGHT_SERVO = 100;
-    private final double CLOSE_LEFT_SERVO = 100;
+    private final double CLOSE_RIGHT_SERVO = 100/256;
+    private final double CLOSE_LEFT_SERVO = 100/256;
 ~~~
 
 ## Instantiate your GamepadTask in init()
