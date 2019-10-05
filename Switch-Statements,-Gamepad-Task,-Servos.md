@@ -83,4 +83,6 @@ When a match is found, and the job is done, it's time for a break. There is no n
         }
     }
 ~~~
+The **default** Keyword
+The default keyword specifies some code to run if there is no case match.
 
