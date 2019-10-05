@@ -57,6 +57,12 @@ This is how it works:
 * The value of the expression is compared with the values of each case.
 * If there is a match, the associated block of code is executed.
 
+The **break** Keyword
+
+When Java reaches a break keyword, it breaks out of the switch block.
+
+This will stop the execution of more code and case testing inside the block.
+When a match is found, and the job is done, it's time for a break. There is no need for more testing.
 ~~~
     @Override
     public void handleEvent(RobotEvent e)
