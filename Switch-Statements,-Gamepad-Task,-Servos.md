@@ -59,7 +59,7 @@ This is how it works:
 * The value of the expression is compared with the values of each case.
 * If there is a match, the associated block of code is executed.
 
-The **break** Keyword
+The **break** Keyword:
 
 When Java reaches a break keyword, it breaks out of the switch block.
 
