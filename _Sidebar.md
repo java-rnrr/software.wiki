@@ -8,6 +8,7 @@
     * [Java Intro](./Intro-to-Java)
     * [REV Control Hub](./Rev-Control-Hub)
     * [Four Wheel Drive Train](./Four-Wheel-Drive)
+    * [GamepadTask, Servos, and Switch Statements](./Switch-Statements,-Gamepad-Task,-Servos)
 
 
 
