@@ -12,5 +12,6 @@
     * [Git Tutorial](https://github.com/java-rnrr/software/wiki/Git--Tutorial)
     * [Intro to Java](https://github.com/java-rnrr/software/wiki/Intro-to-Java)
     * [Four Wheel Drive Train](https://github.com/java-rnrr/software/wiki/Four-Wheel-Drive)
+    * [GamepadTask, Servos, and Switch Statements](https://github.com/java-rnrr/software/wiki/Switch-Statements,-Gamepad-Task,-Servos)
 
 
