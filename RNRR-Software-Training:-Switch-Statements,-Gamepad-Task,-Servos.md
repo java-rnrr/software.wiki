@@ -46,7 +46,7 @@ Note: These will not be the final open and close positions, you will need to tes
 ~~~
 
 ## Update your handleEvent function to handle a GamepadEvent
-
+We are using a switch statement to handle the button logic.
 ~~~
     @Override
     public void handleEvent(RobotEvent e)
