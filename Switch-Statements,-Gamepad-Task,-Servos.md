@@ -23,10 +23,14 @@ You can name these whatever you would like. Feel free to give your servo variabl
 ~~~
 
 ## Call HardwareMap.Servo.get in init()
-Use HardwareMap.Servo.get to get your Servo Configuration
+Use HardwareMap.Servo.get to get your Servo Configuration and set initial Servo positions
 ~~~
     rightServo = hardwareMap.servo.get("rightServo");
     leftServo = hardwareMap.servo.get("leftServo");
+
+    rightServo.setPosition(0);
+    leftServo.setPosition(0);
+
 ~~~
 
 ## Add Constants for Servo Open and Close positions
