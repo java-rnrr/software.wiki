@@ -22,8 +22,8 @@ You can name these whatever you would like. Feel free to give your servo variabl
     private Servo leftServo;
 ~~~
 
-## Use HardwareMap.Servo.get to get your Servo Configuration
-
+## Call HardwareMap.Servo.get in init()
+Use HardwareMap.Servo.get to get your Servo Configuration
 ~~~
     rightServo = hardwareMap.servo.get("rightServo");
     leftServo = hardwareMap.servo.get("leftServo");
@@ -37,6 +37,12 @@ Note: These will not be the final open and close positions, you will need to tes
 
     private final double CLOSE_RIGHT_SERVO = 100;
     private final double CLOSE_LEFT_SERVO = 100;
+~~~
+
+## Instantiate your GamepadTask in init()
+~~~
+    GamepadTask gamepad = new GamepadTask(this, GamepadTask.GamepadNumber.GAMEPAD_1);
+    addTask(gamepad);
 ~~~
 
 ## Update your handleEvent function to handle a GamepadEvent
