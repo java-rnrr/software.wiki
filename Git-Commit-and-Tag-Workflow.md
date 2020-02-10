@@ -11,7 +11,7 @@ AD-SSM2-v7-DG-SSM2-v2-UNT
 DG-SSM2-v3-JP-SSM2-v4-TW-
 
 ## Terkel Check-In
-Check in Any and ALL Terkel updates
+Check in Any and *ALL* Terkel updates
 ~~~
 git add <filename1> <filename2>  (for every file that you want to commit
 Git commit -m “Updated Terkel from TK-AD-SSM2-v3 and update X and Y”
@@ -19,6 +19,7 @@ Git tag TK-JP-SSM2-v1
 Git push origin <branch name>
 Git push tags
 ~~~
+
 Go to github.com and verify tags and commits
 
 
