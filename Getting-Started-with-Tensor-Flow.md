@@ -11,9 +11,7 @@ https://github.com/FIRST-Tech-Challenge/fmltc/blob/main/doc/usage.md
 
 - Data sets with consistent backgrounds are important (e.g. Take video on the playing field for training).  The perfect data sets have consistent backgrounds (floor tiles, field walls, game pieces, bumps, etc…) that match up with what they’ll see in the game. 
  
-TensorFlow is not really great at recognizing geometries, but it’s really good at identifying visual/color textures. Like zebra stripes. Or really bright colors that aren’t anywhere else. The bigger the objects (in the image) the better. Also make sure you’re using rigid objects (as opposed to “floppy” objects).
+- TensorFlow is not really great at recognizing geometries, but it’s really good at identifying visual/color textures. Like zebra stripes. Or really bright colors that aren’t anywhere else. The bigger the objects (in the image) the better. Also make sure you’re using rigid objects (as opposed to “floppy” objects).
 
-I think if you printed something in multiple colors, paint the engraved number, and do so on each side, you'd satisfy the visual/color textures thing.
-I think what you want is to have all the game elements in the image and only classify the team element.  That teaches TF that those other things are not team elements.
-And if you do this on the field I think you'll get pretty good results.
+- Craig: I think if you printed something in multiple colors, paint the engraved number, and do so on each side, you'd satisfy the visual/color textures thing. I think what you want is to have all the game elements in the image and only classify the team element.  That teaches TF that those other things are not team elements. And if you do this on the field I think you'll get pretty good results.
 
