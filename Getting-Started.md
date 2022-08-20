@@ -19,9 +19,9 @@
   * Click on Configure->Check for Updates
   * Update and Restart
 
-# How to Create a GITHUB account
+# How to Create a GitHub account
 * Go the the following website for the instructions: [How to Create an Account on GitHub](https://www.wikihow.com/Create-an-Account-on-GitHub)
-  * Got to [GITHUB website](https://github.com)
+  * Got to [GitHubwebsite](https://github.com)
   * Select a username that you would like to use for this account. Make sure you write it down or remember it!!!
   * Select an email address.  I recommend you use your yourname@rocknrollrobots25.com email, but if you prefer you can use another email address, just remember which one. This email is important since it is the one that will receive your activation email with a link to activate the account, so don't pick an email that you cannot log into!!!
   * Select a password and make sure you remember it!  (the password must contain at least one lowercase letter, one number, and seven characters)
