@@ -2,10 +2,18 @@
 # How to Download FTC SDK, terkel, and FTC-Team-25 or FTC-Team-5218
 * Go to https://github.com/RobotGirls
 * Click on the FtcRobotController repo
-* Click on the green "Code" pull down menu and select and click on the overlapping double squares to copy the FtcRobotController git repo 
-* then go to a terminal window on your PC or Mac and go to the FIRST directory and type 'git clone git@github.com:RobotGirls/FtcRobotController.git'
+  * Click on the green "Code" pull down menu and select and click on the overlapping double squares to copy the FtcRobotController git repo 
+  * Then go to a terminal window on your PC or Mac and go to the FIRST directory and type 'git clone git@github.com:RobotGirls/FtcRobotController.git'
 * Do the same steps for the terkel repo
+  *  git clone git@github.com:RobotGirls/terkel.git
 * Do the same steps for the FTC-Team-25 or FTC-Team-5218 git repo depending on which team you belong to.
+  * git clone git@github.com:RobotGirls/FTC-Team-25.git
+  * git clone git@github.com:RobotGirls/FTC-Team-5218.git
+* Then change directory into the FtcRobotController repo
+  * cd FtcRobotController
+* Then switch to either team 25's or 5218's road runner branch depending on your team assignment
+  * git checkout master-25-rr
+  * git checkout master-5218-rr
 # How to Install JDK and Android Studio
 * The Android Studio Tutorial in the link below shows you how to download Android Studio in Section 8
   * [FTC Android Studio  Programming Training Manual](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/android-studio-guide.pdf)
