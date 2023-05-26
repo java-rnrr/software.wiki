@@ -27,8 +27,7 @@
        https://developer.android.com/studio
      * Click the Download button, then click the "I have read terms and conditions..." and click Download button.
      * Then click on the downloaded file and drag it to applications.
-* You must disable Android Studio Instant Run shown in Section 9.2 of the Android Studio Tutorial because it can cause difficult-to-troubleshoot problems with Android Studio.
-  * On the Android Studio launch window, click on Configure->Settings in the bottom right corner. Then go to the "Build, Execution, Deployment" on the left panel of the Settings window and click on the "Instant Run" on the left panel. Then uncheck the "Enable Instant Run..." check box to disable "Instant Run".
+
 
 # How to Update Android Studios
   * Bring up Android Studios
