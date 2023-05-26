@@ -14,6 +14,8 @@
 * Then switch to either team 25's or 5218's road runner branch depending on your team assignment
   * git checkout master-25-rr
   * git checkout master-5218-rr
+
+
 # How to Install JDK and Android Studio
 * The Android Studio Tutorial in the link below shows you how to download Android Studio in Section 8
   * [FTC Android Studio  Programming Training Manual](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/android-studio-guide.pdf)
@@ -21,11 +23,7 @@
   * [FTC Tutorials: Android Studio Setup and Installation](https://youtu.be/uTjYo9w0TaY)
      * The Android Studio Install and Setup Guy talks too fast, so turn on closed-captioning (CC) and use the settings to change the speed to 0.75 or 0.5, so the guy talks slower
      * Before you download and install the Android Studio you should first check the list of system requirements on the Android developer’s website to verify that your system satisfies the list of minimum requirements: https://developer.android.com/studio/install
-     * OBSOLETE: Go to the JDK Download site below: http://www.oracle.com/technetwork/java/javase/downloads/index.html
-       * Select the JDK Platform (JDK) at the top, then it will ask you to click on the "Accept License Agreement check box under the Java SE Development Kit 10.0.2. Then click on the jdk-10.0.2_xxx, for your corresponding device.
-       * Then go thru the installation process for JDK
      * Android Studio Download: 
-       OBSOLETE: http://developer.android.com/sdk/index.html
        https://developer.android.com/studio
      * Click the Download button, then click the "I have read terms and conditions..." and click Download button.
      * Then click on the downloaded file and drag it to applications.
