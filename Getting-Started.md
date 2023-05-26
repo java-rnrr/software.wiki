@@ -12,7 +12,8 @@
        * Select the JDK Platform (JDK) at the top, then it will ask you to click on the "Accept License Agreement check box under the Java SE Development Kit 10.0.2. Then click on the jdk-10.0.2_xxx, for your corresponding device.
        * Then go thru the installation process for JDK
      * Android Studio Download: 
-       http://developer.android.com/sdk/index.html
+       OBSOLETE: http://developer.android.com/sdk/index.html
+       https://developer.android.com/studio
      * Click the Download button, then click the "I have read terms and conditions..." and click Download button.
      * Then click on the downloaded file and drag it to applications.
 * You must disable Android Studio Instant Run shown in Section 9.2 of the Android Studio Tutorial because it can cause difficult-to-troubleshoot problems with Android Studio.
