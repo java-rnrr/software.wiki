@@ -69,3 +69,5 @@
     * echo $USER
   * Now edit the ~/.bashrc file and remove the '#' at the beginning of the 'export' line and replace REPLACE_WITH_YOUR_USER_NAME with your user name
     * vi ~/.bashrc
+
+# [How to Setup your github ssh keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
