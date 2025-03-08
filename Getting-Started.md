@@ -1,6 +1,18 @@
 
 # How to Download FTC SDK, terkel, and FTC-Team-25 or FTC-Team-5218
 * Go to https://github.com/RobotGirls
+* Click on the 5218-FtcRobotController or 25-FtcRobotController repo
+  * Click on the green "Code" pull down menu and select and click on the overlapping double squares to copy the 
+  * Then go to a terminal window on your PC or Mac and go to the FIRST directory and type one of the following:
+    * 'git clone git@github.com:RobotGirls/5218-FtcRobotController.git'
+    * 'git clone git@github.com:RobotGirls/5218-FtcRobotController.git'
+* Then change directory into the 5218-FtcRobotController or 25-FtcRobotController repo
+  * cd 5218-FtcRobotController
+  OR
+  * cd 25-FtcRobotController
+* Then switch to either team 25's or 5218's road runner branch depending on your team assignment
+  * git checkout master-25-rr
+  * git checkout master-5218-rr
 
 <details>
 <summary>OBSOLETE: If using terkel</summary>
