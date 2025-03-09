@@ -50,12 +50,24 @@ Useful resources:
 <details>
 <summary>Using Visualizing Git</summary>
 
-* HEAD is a reference to the current commit on the currently checked-out branch. It represents the tip of the branch, pointing to the latest commit you're working on. HEAD can be thought of as the "current branch marker" or the "pointer to the active branch."
-* HEAD is pointing to master
-* git log
-* Let's say I made a new file, then I do a 'git commit -m "made a new change"'
-* git commit -m "made a second change"
-* git log
+* Local Repository
+    * HEAD is a reference to the current commit on the currently checked-out branch. It represents the tip of the branch, pointing to the latest commit you're working on. HEAD can be thought of as the "current branch marker" or the "pointer to the active branch."
+    * HEAD is pointing to master
+    * git log
+    * Let's say I made a new file, then I do a 'git commit -m "made a new change"'
+    * git commit -m "made a second change"
+    * git log
+    * make a new branch 'git checkout -b newbranch'
+    * now HEAD is pointing to newbranch
+    * 'git commit' to new branch, so new commit is on 'newbranch', but not on master branch
+    * do another commit to 'newbranch' 'git commit'
+    * now go back to 'master' branch 'git checkout master'
+    * now merge change back to master 'git merge newbranch'
+    * now do a commit on 'master' branch 'git commit'
+    * go 
+
+
+
 
 </details>
 * [Working Tree Visualization](http://ndpsoftware.com/git-cheatsheet.html)
