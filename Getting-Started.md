@@ -26,8 +26,8 @@
 * Then change directory into the FtcRobotController repo
   * cd FtcRobotController
 * Then switch to either team 25's or 5218's road runner branch depending on your team assignment
-  * git checkout master-25-rr
-  * git checkout master-5218-rr
+  * ```git checkout master-25-rr```
+  * ```git checkout master-5218-rr```
 </details>
 
 
